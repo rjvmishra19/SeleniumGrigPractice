@@ -10,7 +10,9 @@ public class AppTest
 
     @Test
     public void firstMethod(){
-        WebDriver
+            String url="https://www.ebay.com/";
+
+            String title="Electronics, Cars, Fashion, Collectibles & More | eBay";
     }
 
 }
